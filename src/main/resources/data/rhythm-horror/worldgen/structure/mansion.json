@@ -1,0 +1,7 @@
+{
+ "type": "rhythm-horror:mansion",
+ "biomes": "#rhythm-horror:has_mansion",
+ "step": "surface_structures",
+ "spawn_overrides": {},
+ "terrain_adaptation": "beard_thin"
+}

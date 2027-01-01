@@ -1,0 +1,15 @@
+{
+ "item.rhythm-horror.rhythm_selector": "Beat Radio",
+ "item.rhythm-horror.cursed_crown_shard": "Cursed Crown Shard",
+ "item.rhythm-horror.cursed_top_hat": "Cursed Top Hat",
+ "item.rhythm-horror.conductor_baton": "Conductor Baton",
+ "itemGroup.rhythm-horror": "Rhythm Horror",
+ "entity.rhythm-horror.beat_bot": "Beat-Bot",
+ "entity.rhythm-horror.pale_lynx": "Pale Lynx",
+ "entity.rhythm-horror.gloom_cat": "Gloom Cat",
+ "entity.rhythm-horror.bucket_head": "Bucket-Head",
+ "entity.rhythm-horror.retro_monitor": "Retro Monitor",
+ "entity.rhythm-horror.jaw_titan": "The Jaw Titan",
+ "entity.rhythm-horror.shadow_conductor": "The Shadow Conductor",
+ "entity.rhythm-horror.shadow_minion": "Shadow Minion"
+}

@@ -1,0 +1,34 @@
+{
+ "synth_beat": {
+  "sounds": [
+   {
+    "name": "rhythm-horror:synth_beat",
+    "stream": false
+   }
+  ]
+ },
+ "static_transition": {
+  "sounds": [
+   {
+    "name": "rhythm-horror:static_transition",
+    "stream": false
+   }
+  ]
+ },
+ "titan_roar": {
+  "sounds": [
+   {
+    "name": "rhythm-horror:titan_roar",
+    "stream": false
+   }
+  ]
+ },
+ "conductor_theme": {
+  "sounds": [
+   {
+    "name": "rhythm-horror:conductor_theme",
+    "stream": true
+   }
+  ]
+ }
+}

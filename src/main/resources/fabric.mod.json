@@ -1,0 +1,4 @@
+{"schemaVersion":1,"id":"rhythm-horror","version":"${version}","name":"Rhythm Horror","description":"Original rhythm-horror mod","license":"MIT","environment":"*",
+"entrypoints":{"main":["com.craftmaker.rhythm.RhythmMod"],"client":["com.craftmaker.rhythm.client.RhythmClient"]},
+"mixins":["rhythm-horror.mixins.json"],
+"depends":{"fabricloader":">=0.15.0","minecraft":"1.20.1","java":">=17","fabric-api":">=0.92.0","geckolib":">=4.4.9"}}

@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shaped",
+ "pattern": [
+  " W ",
+  "WSW",
+  "WWW"
+ ],
+ "key": {
+  "W": {
+   "item": "minecraft:black_wool"
+  },
+  "S": {
+   "item": "rhythm-horror:cursed_crown_shard"
+  }
+ },
+ "result": {
+  "item": "rhythm-horror:cursed_top_hat"
+ }
+}

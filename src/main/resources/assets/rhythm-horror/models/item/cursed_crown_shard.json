@@ -1,0 +1,6 @@
+{
+ "parent": "item/generated",
+ "textures": {
+  "layer0": "rhythm-horror:item/cursed_crown_shard"
+ }
+}
